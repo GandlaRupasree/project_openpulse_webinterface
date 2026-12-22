@@ -1,0 +1,2 @@
+OPENPULSE_DB=data/openpulse.db
+OPENPULSE_USER_AGENT=OpenPulseBot/1.0 (+https://github.com/your-name/openpulse)
